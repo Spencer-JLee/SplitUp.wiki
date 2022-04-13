@@ -1,3 +1,3 @@
 # SplitUp
 
-# Proposal
+# Design Docs
