@@ -10,7 +10,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-# 'friends'
+# `friends`
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -40,6 +40,24 @@
 | `user_id`    | integer   | not null              |
 | `expense_id` | integer   | not null              |
 | `balance`    | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+# `groups`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `name`       | string    | not null              |
+| `type`       | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+# `group_members`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | string    | not null              |
+| `group_id`   | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
