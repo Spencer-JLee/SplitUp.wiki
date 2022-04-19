@@ -1,0 +1,20 @@
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/users/:user_id`
+  * `DashboardComponent`
+  * `GroupIndex`
+    * `GroupIndexItem`
+  * `ExpenseIndex`
+    * `ExpenseIndexItem`
+* `/expenses/:expense_id`
+  * `ExpenseShow`
+* `/expenses/new`
+  * `ExpenseForm`
+* `/groups/:group_id`
+  * `GroupShow`
+* `/groups/new`
+  * `GroupForm`
