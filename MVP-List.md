@@ -10,17 +10,18 @@ SplitUp, a clone of Splitwise, is a single-page web application that allows user
 * If the user wants to try the website without logging in, a demo is available.
 * Users will be unable to use any of the functionality without logging in or using a demo.
 
-# 3) Friending (3 days)
-* Users can see what friends they have on their dashboard.
-* Users can add their friends by sending a request based upon their username/email address.
-* Users must be in the database to send a request to them.
-* Users can accept the request to create a friend relationship.
-
-# 4) Expenses (3 days)-CRUD
+# 3) Expenses (3 days)-CRUD
 * Users can create an expense by giving it a title and adding an amount to be paid.
 * Expenses can have additional features such as comments.
 * Users can add their friends and other users to the expense.
 * Users can select how the expense will be divided and pay for their given expense.
+* A user can pay up to the total amount of the expense and their balance for the expense will update based upon the amount they have paid.
+
+# 4) Friending (3 days)
+* Users can see what friends they have on their dashboard.
+* Users can add their friends by sending a request based upon their username/email address.
+* Users must be in the database to send a request to them.
+* Users can accept the request to create a friend relationship.
 
 # 5) Balances (3 days)
 * Users can see how much they owe to a person and how much that person owes them.
@@ -31,7 +32,7 @@ SplitUp, a clone of Splitwise, is a single-page web application that allows user
 * Users will be able to comment to a thread of a given expense.
 * Users can also delete their comment in a selected thread.
 
-# 7) Production README (1 day)
+# 7) Production README (0.5 day)
 
 # Bonus
 * Users will be able to add friends to a group
