@@ -19,13 +19,15 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `user_id`    | integer   | not null              |
-| `friend_id`  | integer   | not null              |
+| `user_id`    | integer   | not null, indexed     |
+| `friend_id`  | integer   | not null, indexed     |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
 * joins table between users when creating a friend relationship
 * each `user_id` and `friend_id` pair will be constrained to being unique
+* When looking for friends of a given user, the database will search based upon the id of the user matching either `user_id` or `friend_id`
+  * Upon finding the id that matches the given user's, to list all of the friends, a list of the other users in the friends relationship will be returned
 
 # `expenses`
 
