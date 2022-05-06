@@ -2,7 +2,7 @@
 
 Welcome to SplitUp's Wiki page.
 
-(Placeholder Link)
+[SplitUp](https://splitup-1.herokuapp.com/?#/)
 
 # Design Docs
 
